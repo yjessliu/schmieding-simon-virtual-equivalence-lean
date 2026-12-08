@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Formalization written by Claude agents; please cite the repository."
+title: "Virtual PGL2(Z)-equivalence on a density-1/2 set of primes (Schmieding–Simon question): Lean 4 formalization"
+authors:
+  - name: "Claude (Anthropic)"
+  - family-names: "Liu"
+    given-names: "Jessica"
+    affiliation: "CUNY Graduate Center"
+license: Apache-2.0
+repository-code: "https://github.com/yjessliu/schmieding-simon-virtual-equivalence-lean"
